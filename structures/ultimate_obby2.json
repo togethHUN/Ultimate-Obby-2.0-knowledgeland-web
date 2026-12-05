@@ -1,0 +1,226 @@
+{
+    "project": {
+        "game": {
+            "name": "Ultimate Obby 2.0",
+            "elements": [
+                {
+                    "areas": [
+                        "Transition levels",
+                        "Starting Area",
+                        "Forgotten Pillars",
+                        "Obby Rookie's Mount",
+                        "Staircases of Ascension",
+                        "Tesla Tower 2.0",
+                        "Tripyramids",
+                        "Timmies",
+                        "Pararcadiaway",
+                        "Giant Hallways",
+                        "9 Needles",
+                        "Glass Buildings 'n Balconies",
+                        "Lost Void",
+                        "Edgeland",
+                        "The Spire",
+                        "Grande Finale 2.0",
+                        "End Area"
+                    ],
+                    "sub-areas": {
+                        "Starting Area": [],
+                        "Forgotten Pillars": [],
+                        "Obby Rookie's Mount": [],
+                        "Staircases of Ascension": {
+                            "Reset Lava": "Reset Lava"
+                        },
+                        "Tesla Tower 2.0": [
+                            "1st Tilted Section",
+                            "2nd Tilted Section",
+                            "3rd Tilted Section",
+                            "4th Tilted Section"
+                        ],
+                        "Tripyramids": [
+                            "Tripyra",
+                            "Movyra",
+                            "Phodapyra"
+                        ],
+                        "Timmies": [
+                            "1st Table",
+                            "2nd Table",
+                            "3rd Table",
+                            "Extra Table"
+                        ],
+                        "Pararcadiaway": [
+                            "Parabolaland",
+                            "Arcadia Bay",
+                            "Winding Walkway"
+                        ],
+                        "Giant Hallways": [
+                            ["F1"],
+                            ["F2", {
+                                "F2": "Outside 1"
+                            }],
+                            ["F3"],
+                            ["F4", {
+                                "F4": "Outside 2"
+                            }],
+                            ["F5"],
+                            ["F6"],
+                            ["F7", {
+                                "F7": "Outside 3"
+                            }],
+                            ["F8"],
+                            ["F9"],
+                            ["CL"]
+                            
+                        ],
+                        "9 Needles": [
+                            ["1st Needle"],
+                            ["2nd Needle"],
+                            ["3rd Needle"],
+                            ["4th Needle"],
+                            ["5th Needle"],
+                            ["6th Needle"],
+                            ["7th Needle"],
+                            ["8th Needle"],
+                            ["9th Needle", {
+                                "Reset Lava": "Reset Checkers"
+                            }]
+                        ],
+                        "Glass Buildings 'n Balconies": [
+                            "Glass Building 1",
+                            "Balcony 1",
+                            "Glass Building 2",
+                            "Balcony 2",
+                            "Balcony 3",
+                            "Glass Building 3",
+                            "Balcony 4",
+                            "Balcony 5"
+                        ],
+                        "Lost Void": [
+                            "Lost Pillars"
+                        ],
+                        "Edgeland": [
+                            "Conveyor Switch Hell"
+                        ],
+                        "The Spire": [
+                            "Base Camp",
+                            "Camp 1",
+                            "Orange Zone",
+                            "Red Zone",
+                            "Camp 2",
+                            "Blue Zone",
+                            "Camp 3",
+                            "Camp 4",
+                            "Death Zone",
+                            "Climb",
+                            "The Summit"
+                        ],
+                        "Grande Finale 2.0": [
+                            "Entrance",
+                            [
+                                "Starting Area",
+                                "Forgotten Pillars",
+                                "Timmies",
+                                "Cylindrical Chaos",
+                                "Giant Hallways",
+                                "Blue Phew Red Ded",
+                                "Pararcadiaway",
+                                "Glass Buildings 'n Balconies",
+                                "Tesla Tower",
+                                "Spherical Suffering, Mirror",
+                                "10th Needle",
+                                "Staircases of Ascension",
+                                "Lost Void",
+                                "Junkyard",
+                                "Triangular Terror",
+                                "Greyzone & Tricolor",
+                                "Grandepyra",
+                                "Phantoms & Trusses",
+                                "Truss Materials",
+                                "Poles & Checkers",
+                                "Checkerland",
+                                "The Tower of Ultimate Obby 2.0",
+                                {
+                                    "Reset Lava": [
+                                        "999 Flashback",
+                                        "6969 Flashback",
+                                        "Citadel of Void"
+                                    ]
+                                }
+                            ]
+
+                            
+                        ],
+                        "End Area": []
+                    }
+                },
+                {
+                    "stage types": {
+                        "in-game achievement types": [
+                            "Normal",
+                            "Blue Phew Red Ded",
+                            "Triangular Terror",
+                            "Cylindrical Chaos",
+                            "Spherical Suffering",
+                            "Blended",
+                            "Orange Outrage",
+                            "Red of Ruthlessness",
+                            "Blue Blues",
+                            "Lava Ceiling",
+                            "Junkyard",
+                            "Mirror",
+                            "Beat"
+                        ],
+                        "non-achievement types": []
+                    }
+                },
+                {
+                    "obstacle types": {
+                        "in-game achievement types": [
+                            "Regular",
+                            "Transparent",
+                            "Ice",
+                            "Lava",
+                            "Disappearing",
+                            "Conveyor",
+                            "Blinking",
+                            "Blinking 2.0",
+                            "Phantom",
+                            "Phantom 2.0",
+                            "Phantom 3.0",
+                            "Phantom 9000.0",
+                            "Blinking Lava",
+                            "Blinking 2.0 Lava",
+                            "Phantom Lava",
+                            "Vanishing",
+                            "Vanishing 2.0",
+                            "Pole",
+                            "Small Pole",
+                            "Unknown Matter Pole",
+                            "Zetta Pole",
+                            "ToTaS Pole",
+                            "Reverse Phantom",
+                            "Reverse Phantom Lava",
+                            "Antimatter",
+                            "Dog",
+                            "RESET LAVA"
+                        ],
+                        "non-achievement types": []
+                    }
+                }, 
+                {
+                    "stages": [
+                        {
+                            "stageId": 1,
+                            "area": ["", {
+                                "sub-area": [""]
+                            }],
+                            "stage type": [""],
+                            "obstacle type": [""],
+                            "title": "",
+                            "torch": null
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}
