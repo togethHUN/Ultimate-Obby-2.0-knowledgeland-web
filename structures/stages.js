@@ -7,7 +7,7 @@ const OUTPUT_PATH = new URL("./stages.json", import.meta.url);
 const ALLOWED_TORCHES = new Set(["orange", "red", "blue"]);
 
 // [from, to, area, subArea]
-// A subArea tömb az adott stageId-hoz tartozó alterületeket sorolja fel fentről lefelé.
+// The subArea array lists sub-areas for the given stageId from top to bottom.
 const STAGE_SEGMENTS = [
   // Starting Area: 1-200
   [1, 200, "Starting Area", []],
@@ -169,7 +169,7 @@ const STAGE_SEGMENTS = [
   [9701, 9795, "Edgeland", ["Conveyor Switch Hell"]],
   [9796, 9798, "Edgeland", []],
 
-  // The Spire: 9799-10229 (10229 átadja a stafétát a Grande Finale 2.0-nak)
+  // The Spire: 9799-10229 (stage 10229 hands off to Grande Finale 2.0)
   [9799, 9799, "The Spire", ["Base Camp"]],
   [9800, 9869, "The Spire", []],
   [9870, 9870, "The Spire", ["Camp 1"]],
@@ -189,6 +189,7 @@ const STAGE_SEGMENTS = [
   [10208, 10220, "The Spire", ["Death Zone"]],
   [10221, 10223, "The Spire", []],
   [10224, 10228, "The Spire", ["Climb"]],
+  [10229, 10229, "The Spire", ["The Summit"]],
 
   // Grande Finale 2.0: 10229-10254
   [10229, 10229, "Grande Finale 2.0", ["The Entrance"]],
@@ -218,8 +219,9 @@ const STAGE_SEGMENTS = [
   [10253, 10253, "Grande Finale 2.0", ["Grande Finale & Flashbacks", "Reset Lava Trilogy", "6969 Flashback"]],
   [10254, 10254, "Grande Finale 2.0", ["Grande Finale & Flashbacks", "Reset Lava Trilogy", "Citadel of Void"]],
 
-  // End Area: 10255-10275 (Winner's Heaven)
-  [10255, 10275, "End Area", ["Winner's Heaven"]],
+  // End Area: 10255-10275 (Winner's Heaven only at 10275)
+  [10255, 10274, "End Area", []],
+  [10275, 10275, "End Area", ["Winner's Heaven"]],
 ];
 
 function isValidTorch(value) {
@@ -247,7 +249,7 @@ function resolveAreaForStage(stageId) {
 function createStage(stageId, torch = null) {
   if (!isValidTorch(torch)) {
     throw new TypeError(
-      `Érvénytelen 'torch' érték a ${stageId}. szintnél: ${String(torch)} (csak null, 'orange', 'red' vagy 'blue' engedélyezett)`
+      `Invalid 'torch' value at stage ${stageId}: ${String(torch)} (only null, 'orange', 'red', or 'blue' are allowed)`
     );
   }
 
@@ -276,10 +278,10 @@ async function main() {
     : JSON.stringify(stages);
 
   await writeFile(OUTPUT_PATH, serialized, "utf8");
-  console.log(`Sikeresen kiírva ${stages.length} elem a stages.json fájlba.`);
+  console.log(`Successfully wrote ${stages.length} items to stages.json.`);
 }
 
 main().catch((error) => {
-  console.error("Hiba a stages.json generálása közben:", error);
+  console.error("Error generating stages.json:", error);
   process.exitCode = 1;
 });
